@@ -6,6 +6,10 @@
 <p><strong>AI-Assisted 3D Product Design &amp; Video Automation for E-Commerce Stores</strong><br>
 <em>أتمتة تصميم مشاهد المنتجات وفيديوهات العرض ثلاثية الأبعاد للمتاجر الإلكترونية</em></p>
 
+<p>
+  <a href="https://mashhad3d.codensesoft.com/"><img src="https://img.shields.io/badge/Live_Platform-mashhad3d.codensesoft.com-C9A24B?style=for-the-badge" alt="Live Platform"/></a>
+</p>
+
 <p><code>Python</code> • <code>Model Context Protocol (MCP)</code> • <code>Blender (bpy)</code> • <code>3D Automation</code></p>
 
 </div>
